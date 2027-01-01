@@ -9,6 +9,8 @@
 
 An end-to-end **Retrieval-Augmented Generation (RAG) project** that answers questions about research papers and names the page each answer came from. The pipeline is built with **LangChain**, the search combines **FAISS** and **BM25**, the model runs on **Groq**, every step is traced in **LangSmith**, and a **Streamlit** chat interface shows the passage behind each answer.
 
+🔗 **Live App:** https://rag-document-q-a123.streamlit.app/
+
 ---
 
 ## 📌 Project Overview
