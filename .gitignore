@@ -1,4 +1,12 @@
+# Your secret keys
 .env
-.venv/
-__pycache__/
+.streamlit/secrets.toml
+
+# Papers are downloaded from arXiv, not shared here
 research_papers/
+
+# Created by Python
+.venv/
+venv/
+env/
+__pycache__/
